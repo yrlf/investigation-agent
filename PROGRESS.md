@@ -94,12 +94,12 @@ Build the enterprise architecture **completely in code + IaC** — CDK stack cov
 - **2026-05-10** — Tests use `ThreadedMotoServer`, not `@mock_aws` decorator. `s3fs` is async (aiobotocore); decorator-mode mock is sync-only and breaks with `TypeError: object bytes can't be used in 'await' expression`.
 - **2026-05-10** — `OpenRCADataSource(dataset_root=...)` accepts `Path | str`; factory passes raw env-var string so `s3://` URIs aren't mangled by `Path()`.
 - **2026-05-10** — **Scope expansion**: initial 5-phase plan was tuned to "personal demo + cost-friendly". User explicitly required mimicking enterprise scale, no system-design-interview component omitted. New scope: 12 phases + 3 bonus, full syllabus coverage. Deploy strategy: code + IaC always complete, cloud spend gated to demo windows.
+- **2026-05-10** — **GitHub remote**: published to `git@github.com:yrlf/investigation-agent.git` (private). Push uses WSL SSH key (already trusted by GitHub). Started private to keep room before P5 (auth) lands; flip with `gh repo edit yrlf/investigation-agent --visibility public --accept-visibility-change-consequences` when ready.
 
 ## Open questions / blockers
 
 - **Time commitment** — weekends-only vs full-time sets pace.
 - **Cognito vs hand-rolled JWT** — Cognito is the realistic enterprise choice (matches AWS-native story); confirm worth the setup overhead.
-- **GitHub remote** — push when, public or private repo? (P1 ready to go up.)
 
 ## Done
 

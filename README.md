@@ -4,8 +4,7 @@ A multi-agent LLM system for **root-cause analysis on the OpenRCA benchmark**.
 Built on LangGraph with first-class human-in-the-loop, a pluggable telemetry
 data source, and a small WebUI that streams every step.
 
-<!-- Replace `OWNER` with your GitHub user / org once the repository is public. -->
-[![CI](https://github.com/OWNER/investigation-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/OWNER/investigation-agent/actions/workflows/ci.yml)
+[![CI](https://github.com/yrlf/investigation-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/yrlf/investigation-agent/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)](pyproject.toml)
 
@@ -73,7 +72,7 @@ See [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) for the deeper write-up.
 ### Option A — Docker (no Python setup)
 
 ```bash
-git clone https://github.com/OWNER/investigation-agent.git
+git clone https://github.com/yrlf/investigation-agent.git
 cd investigation-agent
 cp .env.example .env       # fill in ANTHROPIC_API_KEY (or set LLM_PROVIDER=mock)
 docker compose up --build
@@ -83,7 +82,7 @@ docker compose up --build
 ### Option B — Local Python
 
 ```bash
-git clone https://github.com/OWNER/investigation-agent.git
+git clone https://github.com/yrlf/investigation-agent.git
 cd investigation-agent
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements-dev.txt
@@ -199,7 +198,7 @@ ruff check .
 pytest
 ```
 
-Open issues / PRs at <https://github.com/OWNER/investigation-agent>.
+Open issues / PRs at <https://github.com/yrlf/investigation-agent>.
 
 ## License
 
