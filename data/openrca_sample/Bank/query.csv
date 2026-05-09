@@ -1,0 +1,3 @@
+index,instruction,start_time,end_time,component
+0,"Latency spike on payment-service starting at 10:00 UTC. Identify the root-cause component and explain the failure.",2024-03-15 09:58:00,2024-03-15 10:08:00,payment-service
+1,"Order pipeline throwing 5xx errors around 10:01 UTC. Find which component is the source.",2024-03-15 09:58:00,2024-03-15 10:08:00,order-service

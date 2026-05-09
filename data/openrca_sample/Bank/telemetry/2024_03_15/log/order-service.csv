@@ -1,0 +1,14 @@
+timestamp,cmdb_id,level,message
+2024-03-15 09:59:55,order-service,INFO,Processing order id=ORD-1041 customer=CUST-77
+2024-03-15 09:59:58,order-service,INFO,Processing order id=ORD-1042 customer=CUST-12
+2024-03-15 10:00:02,order-service,WARN,Cgroup CPU throttle ratio 0.187 exceeds soft limit
+2024-03-15 10:00:14,order-service,WARN,Cgroup CPU throttle ratio 0.273 exceeds soft limit
+2024-03-15 10:00:31,order-service,ERROR,Request timeout after 800ms while persisting order id=ORD-1051 reason=cpu-saturated
+2024-03-15 10:00:47,order-service,ERROR,Request timeout after 1200ms while persisting order id=ORD-1058 reason=cpu-saturated
+2024-03-15 10:01:03,order-service,ERROR,Container CPU throttled 0.612 of period; serving requests at 18% of capacity
+2024-03-15 10:01:22,order-service,ERROR,Database commit failed: deadline exceeded order id=ORD-1063
+2024-03-15 10:01:35,order-service,ERROR,Container CPU throttled 0.604 of period; queue depth=83
+2024-03-15 10:02:01,order-service,WARN,Recovering: queue depth=42 throttle=0.49
+2024-03-15 10:02:30,order-service,INFO,Throttle ratio dropped below 0.5; latency back to normal
+2024-03-15 10:03:11,order-service,INFO,Processing order id=ORD-1118 customer=CUST-91
+2024-03-15 10:04:02,order-service,INFO,Processing order id=ORD-1130 customer=CUST-12

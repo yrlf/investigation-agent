@@ -1,0 +1,11 @@
+timestamp,cmdb_id,level,message
+2024-03-15 09:59:50,payment-service,INFO,Charged customer=CUST-77 amount=42.10 order=ORD-1041
+2024-03-15 10:00:08,payment-service,WARN,Upstream order-service responded in 213ms (p99 budget 100ms)
+2024-03-15 10:00:33,payment-service,WARN,Upstream order-service responded in 489ms (p99 budget 100ms)
+2024-03-15 10:00:58,payment-service,ERROR,Upstream timeout: order-service exceeded 750ms; returning 503 to caller
+2024-03-15 10:01:14,payment-service,ERROR,Upstream timeout: order-service exceeded 800ms; returning 503 to caller
+2024-03-15 10:01:31,payment-service,ERROR,Upstream timeout: order-service exceeded 815ms; returning 503 to caller
+2024-03-15 10:01:55,payment-service,ERROR,Upstream timeout: order-service exceeded 798ms; returning 503 to caller
+2024-03-15 10:02:24,payment-service,WARN,Upstream order-service latency back under 500ms
+2024-03-15 10:03:10,payment-service,INFO,Charged customer=CUST-91 amount=18.50 order=ORD-1118
+2024-03-15 10:04:00,payment-service,INFO,Charged customer=CUST-12 amount=63.25 order=ORD-1130

@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Reports
+investigation_reports/
+evaluation_reports/
+
+# Real OpenRCA data (large) — only the sample is checked in.
+data/openrca/
+data/openrca_full/
+
+# RAG indexes
+data/rag/index/
+
+# Build artefacts
+dist/
+build/

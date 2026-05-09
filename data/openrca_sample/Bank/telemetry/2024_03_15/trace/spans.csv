@@ -1,0 +1,15 @@
+timestamp,trace_id,span_id,parent_span_id,cmdb_id,operation,duration,status
+2024-03-15 09:59:50,T-1041,S-1,,payment-service,POST /charge,84,OK
+2024-03-15 09:59:50,T-1041,S-2,S-1,order-service,POST /persist,42,OK
+2024-03-15 10:00:01,T-1051,S-1,,payment-service,POST /charge,212,OK
+2024-03-15 10:00:01,T-1051,S-2,S-1,order-service,POST /persist,178,OK
+2024-03-15 10:00:31,T-1058,S-1,,payment-service,POST /charge,810,ERROR
+2024-03-15 10:00:31,T-1058,S-2,S-1,order-service,POST /persist,803,TIMEOUT
+2024-03-15 10:01:03,T-1063,S-1,,payment-service,POST /charge,1205,ERROR
+2024-03-15 10:01:03,T-1063,S-2,S-1,order-service,POST /persist,1198,TIMEOUT
+2024-03-15 10:01:35,T-1080,S-1,,payment-service,POST /charge,815,ERROR
+2024-03-15 10:01:35,T-1080,S-2,S-1,order-service,POST /persist,810,TIMEOUT
+2024-03-15 10:02:30,T-1100,S-1,,payment-service,POST /charge,165,OK
+2024-03-15 10:02:30,T-1100,S-2,S-1,order-service,POST /persist,128,OK
+2024-03-15 10:03:11,T-1118,S-1,,payment-service,POST /charge,82,OK
+2024-03-15 10:03:11,T-1118,S-2,S-1,order-service,POST /persist,46,OK

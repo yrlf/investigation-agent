@@ -1,0 +1,3 @@
+index,root cause occurrence datetime,root cause component,root cause reason
+0,2024-03-15 10:00:30,order-service,CPU resource limit too low caused throttling and cascading latency upstream.
+1,2024-03-15 10:00:30,order-service,CPU resource limit too low caused throttling that surfaced as 5xx in dependent services.

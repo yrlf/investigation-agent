@@ -1,0 +1,17 @@
+timestamp,cmdb_id,kpi_name,value
+2024-03-15 09:58:00,catalog-service,latency_ms,40.1
+2024-03-15 09:59:00,catalog-service,latency_ms,42.3
+2024-03-15 10:00:00,catalog-service,latency_ms,41.8
+2024-03-15 10:01:00,catalog-service,latency_ms,42.7
+2024-03-15 10:02:00,catalog-service,latency_ms,43.0
+2024-03-15 10:03:00,catalog-service,latency_ms,41.5
+2024-03-15 10:04:00,catalog-service,latency_ms,40.2
+2024-03-15 10:05:00,catalog-service,latency_ms,40.1
+2024-03-15 09:58:00,catalog-service,cpu_pct,28.0
+2024-03-15 09:59:00,catalog-service,cpu_pct,29.4
+2024-03-15 10:00:00,catalog-service,cpu_pct,30.1
+2024-03-15 10:01:00,catalog-service,cpu_pct,30.8
+2024-03-15 10:02:00,catalog-service,cpu_pct,29.2
+2024-03-15 10:03:00,catalog-service,cpu_pct,28.7
+2024-03-15 10:04:00,catalog-service,cpu_pct,28.1
+2024-03-15 10:05:00,catalog-service,cpu_pct,27.9
